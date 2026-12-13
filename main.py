@@ -258,7 +258,7 @@ async def generate_image(message: types.Message):
     prompt = message.text.strip()
     waiting_for_prompt.discard(user_id)
 
-    status = await message.answer("🎨 Создаю изображение...")
+    status = await message.answer("🎨 Создаю изображение...Подожди примерно 1 мин.Не убегай🥹")
 
     try:
         response = await client.images.generate(
